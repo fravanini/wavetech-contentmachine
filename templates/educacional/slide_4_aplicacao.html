@@ -1,0 +1,41 @@
+{% extends "../base_slide.html" %}
+{% block content %}
+<div class="slide">
+  <div class="slide-header" style="margin-bottom:40px;">
+    <div class="logo logo-mini">
+      <svg width="22" height="22" viewBox="0 0 44 44" fill="none">
+        <polygon points="4,8 12,36 22,18 32,36 40,8 35,8 32,20 22,38 12,20 9,8" fill="#00FFB3"/>
+      </svg>
+      <div class="logo-word" style="font-size:15px;">Wave<span>Tech</span></div>
+    </div>
+    <div class="page-indicator">QUANT EDUCATION</div>
+  </div>
+
+  <div class="slide-body" style="gap:28px;">
+    <div>
+      <div class="category">COMO USAMOS NO WAVETECH</div>
+      <div class="headline-md">{{ application_headline }}</div>
+    </div>
+
+    <div class="highlight-box">{{ application_insight }}</div>
+
+    <div class="body-text" style="flex:1;font-size:17px;">{{ application_explanation }}</div>
+
+    {% if metrics_row %}
+    <div style="display:flex;gap:16px;">
+      {% for m in metrics_row %}
+      <div style="flex:1;background:var(--bg-elevated);border:1px solid var(--hairline);border-radius:var(--r-md);padding:16px 18px;text-align:center;">
+        <div style="font-family:var(--font-data);font-size:11px;text-transform:uppercase;letter-spacing:0.12em;color:var(--text-muted);margin-bottom:6px;">{{ m.label }}</div>
+        <div style="font-family:var(--font-data);font-size:26px;font-weight:500;color:var(--accent);">{{ m.value }}</div>
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+
+  <div class="slide-footer">
+    <div class="footer-url">wavetechtrading.com</div>
+    <div class="footer-page">4 / 6</div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,42 @@
+{% extends "../base_slide.html" %}
+{% block content %}
+<div class="slide">
+  <div class="slide-glow"></div>
+  <svg class="slide-waves" viewBox="0 0 1080 1080" preserveAspectRatio="none">
+    <path d="M-100,700 Q300,580 600,660 Q900,740 1200,620" fill="none" stroke="rgba(0,255,179,0.04)" stroke-width="1.5"/>
+    <path d="M-100,820 Q250,700 550,780 Q850,860 1200,740" fill="none" stroke="rgba(0,255,179,0.03)" stroke-width="1"/>
+  </svg>
+
+  <div class="slide-header" style="margin-bottom:52px;">
+    <div class="logo">
+      <svg width="36" height="36" viewBox="0 0 44 44" fill="none">
+        <polygon points="4,8 12,36 22,18 32,36 40,8 35,8 32,20 22,38 12,20 9,8" fill="#00FFB3"/>
+      </svg>
+      <div class="logo-word">Wave<span>Tech</span></div>
+    </div>
+    <div class="page-dot"></div>
+  </div>
+
+  <div class="slide-body" style="justify-content:space-between;">
+    <div>
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <span class="badge badge-cyan">MARKET NEWS</span>
+        <span class="badge badge-muted">XAUUSD</span>
+        <span class="news-source">{{ news_source }} · {{ news_date }}</span>
+      </div>
+      <div class="headline-hero" style="font-size:58px;line-height:1.08;">{{ headline }}</div>
+    </div>
+
+    <div>
+      <div class="divider-short"></div>
+      <div class="subtitle" style="font-size:19px;">{{ subtitle }}</div>
+      <div class="body-text" style="margin-top:16px;font-size:16px;">{{ teaser }}</div>
+    </div>
+  </div>
+
+  <div class="slide-footer">
+    <div class="footer-url">wavetechtrading.com</div>
+    <div class="footer-page">1 / 6</div>
+  </div>
+</div>
+{% endblock %}

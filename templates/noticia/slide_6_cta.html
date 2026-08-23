@@ -1,0 +1,39 @@
+{% extends "../base_slide.html" %}
+{% block content %}
+<div class="slide">
+  <div class="slide-glow"></div>
+
+  <div class="slide-header" style="margin-bottom:0;">
+    <div class="logo">
+      <svg width="36" height="36" viewBox="0 0 44 44" fill="none">
+        <polygon points="4,8 12,36 22,18 32,36 40,8 35,8 32,20 22,38 12,20 9,8" fill="#00FFB3"/>
+      </svg>
+      <div class="logo-word">Wave<span>Tech</span></div>
+    </div>
+    <div class="page-indicator">MARKET NEWS</div>
+  </div>
+
+  <div class="slide-body" style="justify-content:center;align-items:center;text-align:center;gap:28px;">
+    <div>
+      <div class="category" style="margin-bottom:16px;">ESTRATÉGIAS SISTEMÁTICAS</div>
+      <div class="headline-lg" style="font-size:44px;">{{ cta_headline }}</div>
+    </div>
+
+    <div class="divider-short" style="margin:0 auto;"></div>
+
+    <div class="body-text" style="max-width:820px;font-size:17px;">{{ cta_body }}</div>
+
+    <div class="cta-btn">{{ cta_button_text }}</div>
+
+    <div style="font-family:var(--font-data);font-size:13px;color:var(--text-muted);letter-spacing:0.04em;line-height:1.9;">
+      Breaker · Crest · Swell · Riptide · Current<br>
+      <span style="color:var(--accent);">Live no MQL5 Market</span>
+    </div>
+  </div>
+
+  <div class="slide-footer">
+    <div class="footer-url">wavetechtrading.com</div>
+    <div class="footer-page">6 / 6</div>
+  </div>
+</div>
+{% endblock %}

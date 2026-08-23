@@ -1,0 +1,37 @@
+{% extends "../base_slide.html" %}
+{% block content %}
+<div class="slide">
+  <div class="slide-header" style="margin-bottom:0;">
+    <div class="logo logo-mini">
+      <svg width="22" height="22" viewBox="0 0 44 44" fill="none">
+        <polygon points="4,8 12,36 22,18 32,36 40,8 35,8 32,20 22,38 12,20 9,8" fill="#00FFB3"/>
+      </svg>
+      <div class="logo-word" style="font-size:15px;">Wave<span>Tech</span></div>
+    </div>
+    <div class="page-indicator">{{ wave_label }}</div>
+  </div>
+
+  <div class="slide-body" style="justify-content:center;align-items:center;text-align:center;gap:0;">
+    <div class="metric-label" style="font-size:14px;letter-spacing:0.18em;">{{ metric_period }}</div>
+    <div class="metric-big {{ 'neg' if result_value.startswith('-') else '' }}" style="margin:12px 0;">{{ result_value }}</div>
+    <div style="font-family:var(--font-title);font-weight:600;font-size:24px;color:var(--text-secondary);">{{ metric_name }}</div>
+
+    <div style="width:56px;height:1px;background:rgba(0,255,179,0.3);margin:28px auto;"></div>
+
+    <div style="font-family:var(--font-data);font-size:14px;color:var(--text-muted);line-height:1.7;letter-spacing:0.04em;">
+      {{ context_line1 }}<br>{{ context_line2 }}
+    </div>
+
+    {% if disclaimer %}
+    <div style="font-family:var(--font-body);font-size:12px;color:var(--text-dim);margin-top:28px;font-style:italic;max-width:760px;">
+      {{ disclaimer }}
+    </div>
+    {% endif %}
+  </div>
+
+  <div class="slide-footer">
+    <div class="footer-url">wavetechtrading.com</div>
+    <div class="footer-page">2 / 6</div>
+  </div>
+</div>
+{% endblock %}

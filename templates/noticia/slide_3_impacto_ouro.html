@@ -1,0 +1,49 @@
+{% extends "../base_slide.html" %}
+{% block content %}
+<div class="slide">
+  <div class="slide-header" style="margin-bottom:40px;">
+    <div class="logo logo-mini">
+      <svg width="22" height="22" viewBox="0 0 44 44" fill="none">
+        <polygon points="4,8 12,36 22,18 32,36 40,8 35,8 32,20 22,38 12,20 9,8" fill="#00FFB3"/>
+      </svg>
+      <div class="logo-word" style="font-size:15px;">Wave<span>Tech</span></div>
+    </div>
+    <div class="page-indicator">MARKET NEWS</div>
+  </div>
+
+  <div class="slide-body" style="gap:28px;">
+    <div>
+      <div class="category">IMPACTO NO OURO</div>
+      <div class="headline-md">{{ impact_headline }}</div>
+    </div>
+
+    <div class="divider"></div>
+
+    <ul class="bullet-list">
+      {% for point in impact_points %}
+      <li><span class="dot"></span><span>{{ point }}</span></li>
+      {% endfor %}
+    </ul>
+
+    {% if price_move %}
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:auto;">
+      <div class="metric-card">
+        <div class="label">XAUUSD Move</div>
+        <div class="value {% if price_move_positive %}{% else %}neg{% endif %}">{{ price_move }}</div>
+        <div class="context">{{ price_move_context }}</div>
+      </div>
+      <div class="metric-card">
+        <div class="label">Período</div>
+        <div class="value" style="font-size:26px;color:var(--text-primary);">{{ price_period }}</div>
+        <div class="context">{{ price_session }}</div>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+
+  <div class="slide-footer">
+    <div class="footer-url">wavetechtrading.com</div>
+    <div class="footer-page">3 / 6</div>
+  </div>
+</div>
+{% endblock %}

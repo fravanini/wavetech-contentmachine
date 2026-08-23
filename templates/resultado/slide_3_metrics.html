@@ -1,0 +1,41 @@
+{% extends "../base_slide.html" %}
+{% block content %}
+<div class="slide">
+  <div class="slide-header" style="margin-bottom:40px;">
+    <div class="logo logo-mini">
+      <svg width="22" height="22" viewBox="0 0 44 44" fill="none">
+        <polygon points="4,8 12,36 22,18 32,36 40,8 35,8 32,20 22,38 12,20 9,8" fill="#00FFB3"/>
+      </svg>
+      <div class="logo-word" style="font-size:15px;">Wave<span>Tech</span></div>
+    </div>
+    <div class="page-indicator">{{ wave_label }}</div>
+  </div>
+
+  <div class="slide-body" style="gap:32px;">
+    <div>
+      <div class="category">{{ metrics_section_label }}</div>
+      <div class="headline-md">{{ strategy_name }}</div>
+    </div>
+
+    <div class="metrics-grid">
+      {% for m in metrics %}
+      <div class="metric-card" style="border-top: 2px solid {% if m.color == 'accent' %}var(--accent){% elif m.color == 'neg' %}var(--negative){% elif m.color == 'cyan' %}var(--cyan){% else %}var(--border){% endif %};">
+        <div class="label">{{ m.label }}</div>
+        <div class="value {% if m.color == 'neg' %}neg{% elif m.color == 'cyan' %}{% endif %}"
+             style="{% if m.color == 'cyan' %}color:var(--cyan);{% endif %}">{{ m.value }}</div>
+        {% if m.context %}<div class="context">{{ m.context }}</div>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+
+    {% if note %}
+    <div class="highlight-box" style="margin-top:auto;">{{ note }}</div>
+    {% endif %}
+  </div>
+
+  <div class="slide-footer">
+    <div class="footer-url">wavetechtrading.com</div>
+    <div class="footer-page">3 / 6</div>
+  </div>
+</div>
+{% endblock %}

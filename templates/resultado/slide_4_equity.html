@@ -1,0 +1,61 @@
+{% extends "../base_slide.html" %}
+{% block content %}
+<div class="slide">
+  <div class="slide-header" style="margin-bottom:36px;">
+    <div class="logo logo-mini">
+      <svg width="22" height="22" viewBox="0 0 44 44" fill="none">
+        <polygon points="4,8 12,36 22,18 32,36 40,8 35,8 32,20 22,38 12,20 9,8" fill="#00FFB3"/>
+      </svg>
+      <div class="logo-word" style="font-size:15px;">Wave<span>Tech</span></div>
+    </div>
+    <div class="page-indicator">{{ wave_label }}</div>
+  </div>
+
+  <div class="slide-body" style="gap:20px;">
+    <div>
+      <div class="category">EQUITY CURVE · {{ period_label }}</div>
+      <div class="headline-md" style="font-size:28px;">{{ strategy_name }}</div>
+    </div>
+
+    <div class="equity-container" style="flex:1;display:flex;flex-direction:column;justify-content:center;">
+      <svg height="480" viewBox="0 0 968 480" preserveAspectRatio="none" style="width:100%;">
+        <defs>
+          <linearGradient id="curveGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#00FFB3" stop-opacity="0.10"/>
+            <stop offset="100%" stop-color="#00FFB3" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <!-- Area fill -->
+        <path d="{{ equity_area_path }}" fill="url(#curveGrad)"/>
+        <!-- Line -->
+        <polyline points="{{ equity_points }}" fill="none" stroke="#00FFB3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <div style="font-family:var(--font-data);font-size:12px;color:var(--text-muted);letter-spacing:0.06em;">{{ x_start }}</div>
+      <div style="font-family:var(--font-data);font-size:12px;color:var(--text-muted);letter-spacing:0.06em;">{{ x_end }}</div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:4px;">
+      <div style="text-align:center;">
+        <div style="font-family:var(--font-data);font-size:11px;text-transform:uppercase;letter-spacing:0.12em;color:var(--text-muted);">Total</div>
+        <div style="font-family:var(--font-data);font-size:22px;font-weight:500;color:var(--accent);">{{ stat_total }}</div>
+      </div>
+      <div style="text-align:center;border-left:1px solid var(--hairline);border-right:1px solid var(--hairline);">
+        <div style="font-family:var(--font-data);font-size:11px;text-transform:uppercase;letter-spacing:0.12em;color:var(--text-muted);">Max DD</div>
+        <div style="font-family:var(--font-data);font-size:22px;font-weight:500;color:var(--negative);">{{ stat_dd }}</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-family:var(--font-data);font-size:11px;text-transform:uppercase;letter-spacing:0.12em;color:var(--text-muted);">Trades</div>
+        <div style="font-family:var(--font-data);font-size:22px;font-weight:500;color:var(--text-primary);">{{ stat_trades }}</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide-footer">
+    <div class="footer-url">wavetechtrading.com</div>
+    <div class="footer-page">4 / 6</div>
+  </div>
+</div>
+{% endblock %}

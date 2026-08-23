@@ -1,0 +1,44 @@
+{% extends "../base_slide.html" %}
+{% block content %}
+<div class="slide">
+  <div class="slide-header" style="margin-bottom:40px;">
+    <div class="logo logo-mini">
+      <svg width="22" height="22" viewBox="0 0 44 44" fill="none">
+        <polygon points="4,8 12,36 22,18 32,36 40,8 35,8 32,20 22,38 12,20 9,8" fill="#00FFB3"/>
+      </svg>
+      <div class="logo-word" style="font-size:15px;">Wave<span>Tech</span></div>
+    </div>
+    <div class="page-indicator">QUANT EDUCATION</div>
+  </div>
+
+  <div class="slide-body" style="gap:24px;">
+    <div>
+      <div class="category">EXEMPLO PRÁTICO</div>
+      <div class="headline-md">{{ example_headline }}</div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div style="flex:1;display:flex;flex-direction:column;gap:16px;">
+      {% for step in example_steps %}
+      <div style="display:flex;gap:20px;align-items:flex-start;">
+        <div style="font-family:var(--font-data);font-size:13px;font-weight:500;color:var(--accent);background:var(--accent-dim);border:1px solid var(--accent-mid);border-radius:3px;padding:4px 10px;flex-shrink:0;margin-top:2px;">{{ loop.index }}</div>
+        <div style="font-family:var(--font-body);font-size:17px;color:var(--text-secondary);line-height:1.5;">{{ step }}</div>
+      </div>
+      {% endfor %}
+    </div>
+
+    {% if example_result %}
+    <div style="background:var(--bg-elevated);border:1px solid var(--hairline);border-top:2px solid var(--accent);border-radius:var(--r-md);padding:18px 22px;margin-top:auto;">
+      <div style="font-family:var(--font-data);font-size:11px;text-transform:uppercase;letter-spacing:0.14em;color:var(--accent);margin-bottom:6px;">RESULTADO</div>
+      <div style="font-family:var(--font-body);font-size:16px;color:var(--text-secondary);">{{ example_result }}</div>
+    </div>
+    {% endif %}
+  </div>
+
+  <div class="slide-footer">
+    <div class="footer-url">wavetechtrading.com</div>
+    <div class="footer-page">5 / 6</div>
+  </div>
+</div>
+{% endblock %}
