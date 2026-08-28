@@ -23,15 +23,15 @@
       {% for step in example_steps %}
       <div style="display:flex;gap:20px;align-items:flex-start;">
         <div style="font-family:var(--font-data);font-size:13px;font-weight:500;color:var(--accent);background:var(--accent-dim);border:1px solid var(--accent-mid);border-radius:3px;padding:4px 10px;flex-shrink:0;margin-top:2px;">{{ loop.index }}</div>
-        <div style="font-family:var(--font-body);font-size:17px;color:var(--text-secondary);line-height:1.5;">{{ step }}</div>
+        <div style="font-family:var(--font-body);font-size:30px;color:var(--text-secondary);line-height:1.35;">{{ step }}</div>
       </div>
       {% endfor %}
     </div>
 
     {% if example_result %}
-    <div style="background:var(--bg-elevated);border:1px solid var(--hairline);border-top:2px solid var(--accent);border-radius:var(--r-md);padding:18px 22px;margin-top:auto;">
-      <div style="font-family:var(--font-data);font-size:11px;text-transform:uppercase;letter-spacing:0.14em;color:var(--accent);margin-bottom:6px;">RESULTADO</div>
-      <div style="font-family:var(--font-body);font-size:16px;color:var(--text-secondary);">{{ example_result }}</div>
+    <div style="background:var(--bg-elevated);border:1px solid var(--hairline);border-top:2px solid var(--accent);border-radius:var(--r-md);padding:20px 26px;margin-top:auto;">
+      <div style="font-family:var(--font-data);font-size:12px;text-transform:uppercase;letter-spacing:0.14em;color:var(--accent);margin-bottom:8px;">RESULTADO</div>
+      <div style="font-family:var(--font-body);font-size:26px;color:var(--text-secondary);">{{ example_result }}</div>
     </div>
     {% endif %}
   </div>

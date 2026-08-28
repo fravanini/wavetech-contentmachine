@@ -27,8 +27,13 @@ Key differentiators:
 - Monte Carlo stress test live in browser
 - < 0.5% of candidates survive the filter
 
-Always write in {{ language }}. Keep slide text concise — max 3-5 short lines per slide.
-Numbers use DM Mono style (no decoration, just the number).
+Always write in {{ language }}.
+
+INSTAGRAM COPY RULES — follow strictly:
+- Body text: max 2 sentences, max 25 words total. One idea only.
+- Bullet points: max 3 items, each item max 7 words. Short and punchy.
+- No filler words. Every word must earn its space.
+- Numbers use DM Mono style (no decoration, just the number).
 """
 
 
@@ -95,8 +100,8 @@ Return a JSON object with exactly these keys (no extra text, just valid JSON):
     "wave_label": "...",
     "analysis_label": "...",
     "headline": "...",
-    "body_text": "2-3 sentences of quant analysis, market context, and what drove this period's performance",
-    "highlight": "key insight in one sentence",
+    "body_text": "1-2 sentences max, under 25 words. What drove this performance.",
+    "highlight": "key insight — max 15 words",
     "tags": ["XAUUSD", "systematic", "out-of-sample"]
   }},
   "slide_6": {{
@@ -148,14 +153,14 @@ Return a JSON object with exactly these keys (no extra text, just valid JSON):
   }},
   "slide_2": {{
     "event_headline": "...",
-    "event_description": "2-3 sentences explaining what happened factually",
+    "event_description": "1-2 sentences max, under 25 words. What happened.",
     "key_number": "+X.X%",
     "key_number_label": "...",
     "key_number_positive": true
   }},
   "slide_3": {{
     "impact_headline": "...",
-    "impact_points": ["point 1", "point 2", "point 3"],
+    "impact_points": ["max 7 words each", "max 3 items", "punchy and direct"],
     "price_move": "+$XX",
     "price_move_positive": true,
     "price_move_context": "intraday move",
@@ -164,13 +169,13 @@ Return a JSON object with exactly these keys (no extra text, just valid JSON):
   }},
   "slide_4": {{
     "quant_headline": "...",
-    "quant_insight": "key insight for systematic traders",
-    "quant_explanation": "2-3 sentences explaining quant implications",
+    "quant_insight": "key insight — max 15 words",
+    "quant_explanation": "1-2 sentences max, under 25 words.",
     "quant_tags": ["systematic", "XAUUSD", "macro"]
   }},
   "slide_5": {{
     "analysis_headline": "...",
-    "analysis_points": ["point 1", "point 2", "point 3"],
+    "analysis_points": ["max 7 words each", "max 3 items", "direct and sharp"],
     "disclaimer_note": "This is not financial advice. Systematic strategies remove emotional bias from these events."
   }},
   "slide_6": {{
@@ -218,19 +223,19 @@ Return a JSON object with exactly these keys (no extra text, just valid JSON):
   }},
   "slide_2": {{
     "concept_term": "...",
-    "definition": "clear 2-3 sentence definition accessible to a quant trader",
+    "definition": "1-2 sentences max, under 25 words. Simple and clear.",
     "formula": "PF = Gross Profit / Gross Loss",
     "formula_label": "where PF > 1.5 is generally considered robust"
   }},
   "slide_3": {{
     "why_headline": "...",
-    "why_points": ["point 1", "point 2", "point 3"],
-    "why_highlight": "key insight sentence"
+    "why_points": ["max 7 words each", "max 3 items", "sharp and punchy"],
+    "why_highlight": "key insight — max 15 words"
   }},
   "slide_4": {{
     "application_headline": "...",
-    "application_insight": "how WaveTech specifically uses this concept",
-    "application_explanation": "2-3 sentences",
+    "application_insight": "how WaveTech uses this — max 15 words",
+    "application_explanation": "1-2 sentences max, under 25 words.",
     "metrics_row": [
       {{"label": "WaveTech Min", "value": "1.5"}},
       {{"label": "Breaker PF", "value": "1.87"}},
@@ -239,8 +244,8 @@ Return a JSON object with exactly these keys (no extra text, just valid JSON):
   }},
   "slide_5": {{
     "example_headline": "...",
-    "example_steps": ["step 1", "step 2", "step 3", "step 4"],
-    "example_result": "conclusion of the example"
+    "example_steps": ["max 7 words each", "max 3 steps only", "concrete and short"],
+    "example_result": "conclusion — max 15 words"
   }},
   "slide_6": {{
     "cta_headline": "...",

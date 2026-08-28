@@ -19,12 +19,12 @@
 
     <div class="divider"></div>
 
-    <div class="body-text" style="flex:1;font-size:18px;">{{ event_description }}</div>
+    <div class="body-text" style="flex:1;">{{ event_description }}</div>
 
     {% if key_number %}
-    <div style="display:flex;align-items:baseline;gap:16px;padding:20px 24px;background:var(--bg-elevated);border:1px solid var(--hairline);border-radius:var(--r-md);">
-      <div style="font-family:var(--font-data);font-size:48px;font-weight:500;color:{% if key_number_positive %}var(--accent){% else %}var(--negative){% endif %};line-height:1;">{{ key_number }}</div>
-      <div style="font-family:var(--font-body);font-size:16px;color:var(--text-secondary);">{{ key_number_label }}</div>
+    <div style="display:flex;align-items:baseline;gap:20px;padding:24px 28px;background:var(--bg-elevated);border:1px solid var(--hairline);border-radius:var(--r-md);">
+      <div style="font-family:var(--font-data);font-size:72px;font-weight:500;color:{% if key_number_positive %}var(--accent){% else %}var(--negative){% endif %};line-height:1;">{{ key_number }}</div>
+      <div style="font-family:var(--font-body);font-size:24px;color:var(--text-secondary);">{{ key_number_label }}</div>
     </div>
     {% endif %}
   </div>
